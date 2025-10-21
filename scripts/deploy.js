@@ -9,8 +9,8 @@ async function main() {
     // Sepolia configuration
     const usdcToken = "0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238"; // USDC on Sepolia
     const ethUsdPriceFeed = "0x694AA1769357215DE4FAC081bf1f309aDC325306"; // ETH/USD Sepolia
-    const maxBankCapUsd = ethers.utils.parseEther("1000000"); // $1M USD cap
-    const maxWithdrawalPerTxUsd = ethers.utils.parseEther("10000"); // $10K USD per tx
+    const maxBankCapUsd = ethers.utils.parseEther("10"); // $10 USD cap
+    const maxWithdrawalPerTxUsd = ethers.utils.parseEther("2"); // $2 USD per tx
     const admin = await ethers.getSigners().then(signers => signers[0].address);
     
     console.log("Deployment parameters:");

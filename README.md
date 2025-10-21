@@ -2,6 +2,9 @@
 
 A sophisticated decentralized banking smart contract built on Ethereum with advanced features including multi-token support, access control, Chainlink price feeds, and enhanced security mechanisms.
 
+# Deployment
+* Contract [0x1c2F52f205b46EB0466D0Ec9C1d46F8f6b2c54e1](https://sepolia.etherscan.io/address/0x1c2f52f205b46eb0466d0ec9c1d46f8f6b2c54e1)
+
 ## 🚀 New Features in V2
 
 ### Multi-Token Support
