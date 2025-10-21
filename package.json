@@ -1,0 +1,25 @@
+{
+  "name": "kipu-bank-v2",
+  "version": "2.0.0",
+  "description": "Educational Only. DO NOT USE IN PRODUCTION. Advanced KipuBank smart contract with multi-token support, access control, and Chainlink integration",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "keywords": [
+    "ethereum",
+    "solidity",
+    "smart-contracts",
+    "defi",
+    "banking",
+    "chainlink"
+  ],
+  "author": "juancruzmateos",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  }
+}
